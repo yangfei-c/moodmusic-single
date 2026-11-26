@@ -1,11 +1,11 @@
-# EmoMusicRec
+# MoodMusic-Single
 
-EmoMusicRec 是一个面向情绪调节场景的音乐检索系统：输入用户当前文本情绪与调节意图，输出更匹配目标情绪方向的音乐候选。系统采用“连续情绪空间（VA）+ 离散语义标签（Tag）”的白盒组合路径。
+MoodMusic-Single 是一个面向情绪调节场景的音乐检索系统：输入用户当前文本情绪与调节意图，输出更匹配目标情绪方向的音乐候选。系统采用“连续情绪空间（VA）+ 离散语义标签（Tag）”的白盒组合路径。
 
 ## 项目结构
 
 ```text
-EmoMusicRec/
+MoodMusic-Single/
 ├─ configs/
 ├─ data/
 │  ├─ Chinese+English/
